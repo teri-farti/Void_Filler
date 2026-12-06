@@ -102,6 +102,8 @@ teri-farti — VoidFiller
 
 CurseForge: https://www.curseforge.com/minecraft/mc-mods/void-filler
 
+Modrinth: https://modrinth.com/mod/void_filler
+
 Website: https://teri-farti.github.io/tf_game_page/
 
 GitHub: https://github.com/teri-farti
