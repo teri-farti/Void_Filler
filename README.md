@@ -118,7 +118,7 @@ If you want to support the development, here are my crypto addresses:
 
 ## Developer
 
-**teri-farti — VoidFiller**
+**teri-farti — tf_game**
 
 [![Modrinth](https://img.shields.io/badge/Modrinth-00AF5C?style=flat&logo=modrinth&logoColor=white)](https://modrinth.com/mod/void_filler)
 [![CurseForge](https://img.shields.io/badge/CurseForge-F16436?style=flat&logo=curseforge&logoColor=white)](https://www.curseforge.com/minecraft/mc-mods/void-filler)
