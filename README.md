@@ -5,7 +5,6 @@
 ![Minecraft 1.21.1](https://img.shields.io/badge/Minecraft%201.21.1-62B47A?style=flat)
 ![NeoForge 21.1.218](https://img.shields.io/badge/NeoForge%2021.1.218-D45B26?style=flat)
 ![Java 21](https://img.shields.io/badge/Java%2021-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Active Development](https://img.shields.io/badge/Active%20Development-orange?style=flat)
 
 **VoidFiller** is a technology‑focused Minecraft mod developed with an engineering‑driven approach to architecture, system design, and scalability.  
 The mod is built using **Java + NeoForge** and is designed as an expandable ecosystem of machines, energy systems, materials, and infrastructure.  
@@ -90,14 +89,6 @@ At the current stage of development, the project uses fully original assets.
 ### Planned Improvements
 - [ ] New progression
 - [ ] Architecture refactoring
-
----
-
-## Project Status
-
-![Development](https://img.shields.io/badge/Active%20Development-orange?style=flat)
-
-The project is expanding, evolving, and refactoring.
 
 ---
 
